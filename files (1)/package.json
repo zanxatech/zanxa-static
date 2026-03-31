@@ -1,0 +1,15 @@
+{
+  "name": "zanxa-tech",
+  "version": "1.0.0",
+  "description": "Zanxa Tech — Premium Technology Services Website",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "openai": "^4.28.0",
+    "dotenv": "^16.4.5"
+  }
+}
